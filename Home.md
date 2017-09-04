@@ -8,7 +8,7 @@ Abrimos la terminal, la manera más rápida y fácil es por medio de juego de te
 
 # - Crear usuario:
 
-`style="color:#3399FF";`sudo useradd (+ el nombre del usuario a crear)
+sudo useradd (+ el nombre del usuario a crear)
 
 Ejemplo:
 
@@ -42,4 +42,5 @@ vamos a eliminar el usuario "silvio"
 
 sudo userdel silvio
 
-
+# Nota:
+Se utiliza sudo para ejecutar los comandos con permisos de root, si lo estuviéramos realizando estos procedimientos desde el usuario root, no habría que utilizar el comando sudo.
