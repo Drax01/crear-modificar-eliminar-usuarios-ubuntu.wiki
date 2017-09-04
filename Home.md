@@ -86,7 +86,9 @@ su (+ el usuario)
 Ejemplo:
 
 su dcardona
+
 Contraseña:
+
 dcardona@PTL3000087:/home$
 
 * Ahora vamos abrir el archivo "grupos":
