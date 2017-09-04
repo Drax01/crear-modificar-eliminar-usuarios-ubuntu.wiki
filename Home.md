@@ -2,11 +2,11 @@ Welcome to the crear-modificar-eliminar-usuarios-ubuntu wiki!
 
 Autor: José Daniel Cardona Nogueira
 
-## 1. Gestión de usuarios por linea de comandos
+# 1. Gestión de usuarios por linea de comandos
 
 Abrimos la terminal, la manera más rápida y fácil es por medio de juego de teclas "Control + Alt + T"
 
-# - Crear usuario:
+## - Crear usuario:
 
 sudo useradd (+ el nombre del usuario a crear)
 
@@ -18,7 +18,7 @@ sudo useradd scardona
 
 El usuario se crea, podemos cerrar sesión e iniciar con la sesión de scardona
 
-# - Modificar usuario:
+## - Modificar usuario:
 
 Si nos equivocamos con el nombre del usuario podemos modificarlo con el comando:
 
@@ -32,7 +32,7 @@ sudo usermod -l silvio scardona
 
 el nombre "silvio" remplazara al nombre de usuario "scardona"
 
-# Asignar o cambiar contraseña de la cuenta de usuario
+## -Asignar o cambiar contraseña de la cuenta de usuario
 
 Para ingresar una contraseña o cambiarla, el comando es:
 
@@ -48,7 +48,7 @@ Vuelva a escribir la nueva contraseña de UNIX:
 
 Para realizar cambio aplica el mismo comando pero nos pedirá la anterior contraña y posteriormente la nueva contraseña.
 
-# - Eliminar usuario:
+## - Eliminar usuario:
 
 Si deseamos eliminar un usuario el comando es:
 
@@ -60,7 +60,7 @@ vamos a eliminar el usuario "silvio"
 
 sudo userdel silvio
 
-# Nota:
+##  Nota:
 Se utiliza "sudo" para ejecutar los comandos con permisos de root, si lo estuviéramos realizando estos procedimientos desde el usuario root, no habría que utilizar el comando sudo, quedando de la siguiente manera:
 
 useradd scardona 
@@ -69,7 +69,7 @@ userdel silvio
 
 Pero la filosofía de GNU/Linux es evitar de usar el usuario root por motivos de seguridad y mejor usar un usuario estándar con perfil administrador acompañándolo del comando "sudo"
 
-## 2. El nuevo usuario no funciona el comando sudo
+# 2. El nuevo usuario no funciona el comando sudo
 
 En especial ubuntu podemos apreciar que al crear un usuario por linea de comando no funciona el comando sudo para ejecutar aplicaciones o instalaciones, nos aparece el mensaje de error:
 
