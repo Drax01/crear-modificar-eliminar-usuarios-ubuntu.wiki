@@ -2,13 +2,13 @@ Welcome to the crear-modificar-eliminar-usuarios-ubuntu wiki!
 
 Autor: José Daniel Cardona Nogueira
 
-# # 1. Gestión de usuarios por linea de comandos
+## 1. Gestión de usuarios por linea de comandos
 
 Abrimos la terminal, la manera más rápida y fácil es por medio de juego de teclas "Control + Alt + T"
 
 # - Crear usuario:
 
-sudo useradd (+ el nombre del usuario a crear)
+`style="color:#3399FF";`sudo useradd (+ el nombre del usuario a crear)
 
 Ejemplo:
 
